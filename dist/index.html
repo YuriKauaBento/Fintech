@@ -11,21 +11,32 @@
 </head>
 
 <body>
-    <header class="grid grid-cols-2 gap-4 p-4 sm:grid-cols-[1fr_auto_1fr] sm:items-center sm:px-8 border border-black bg-linear-to-r from-blue-200 to-indigo-600">
+    <header class="grid grid-cols-2 gap-4 p-4 sm:grid-cols-[1fr_auto_1fr] sm:items-center sm:px-8 border border-black bg-linear-to-r from-blue-300 to-indigo-800">
 
         <a href="#" class="justify-self-center sm:justify-self-start">
-            <span class="text-4xl sm:text-5xl lg:text-7xl font-bold bg-linear-to-t from-black to-blue-500 bg-clip-text text-transparent">fn</span>
+            <span class="sm:text-5xl lg:text-7xl font-bold bg-linear-to-t from-black to-blue-500 bg-clip-text text-transparent">fn</span>
         </a>
 
-        <h1 class="justify-center items-center text-3xl sm:2xl font-semibold text-white ">DASHBOARD</h1>
+        <h1 class="justify-center items-center lg:text-3xl sm:text-2xl font-semibold text-white ">DASHBOARD</h1>
 
         <div class="flex items-center justify-end gap 3">
             <div class="size-12 sm:size-10 rounded-full lg:size-14 bg-white"aria-hidden="true"></div>
-            <h2 class="text-white text-2xl p-2">USUÁRIO</h2>
+            <h2 class="text-white lg:text-2xl sm:text-2xl p-2">USUÁRIO</h2>
         </div>
-
-        
-
     </header>
+    <div class="flex min-h-screen flex-col md:flex-row">
+        <aside class="flex items-start justify-center lg:text-2xl sm:text-xl w-full md:w-64 self-stretch md:min-h-screen md:shrink-0 bg-linear-to-b from-blue-300 to-indigo-800 text-white px-4 py-4 md:px-5 md:py-8">
+            <nav aria-label="Navegação Principal">
+                <ul class="flex flex-row flex-wrap gap-2 md:flex-col w-full">
+                    <li>
+                        <a href="#Lancamentos" class="block rounded-lg px-4 py-3 transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-white duration-300">Lançamentos</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+    </div>
+    <main>
+    </main>
+
 </body>
 </html>
