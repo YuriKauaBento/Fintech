@@ -11,18 +11,26 @@
 </head>
 
 <body>
-    <header class="grid grid-cols-2 gap-4 p-4 sm:grid-cols-[1fr_auto_1fr] sm:items-center sm:px-8 border border-black bg-linear-to-r from-blue-300 to-indigo-800">
+    <header class="flex items-center p-4 md:px-0 bg-linear-to-r from-blue-300 to-indigo-800">
 
-        <a href="#" class="justify-self-center sm:justify-self-start">
+        <a href="#" class="flex justify-center items-center md:w-56 lg:w-64 md:shrink-0">
             <span class="sm:text-5xl lg:text-7xl font-bold bg-linear-to-t from-black to-blue-500 bg-clip-text text-transparent">fn</span>
         </a>
 
-        <h1 class="justify-center items-center lg:text-3xl sm:text-2xl font-semibold text-white ">DASHBOARD</h1>
+        <div class="flex-1 grid grid-cols-3 items-center">
+            <div></div>
 
-        <div class="flex items-center justify-end gap 3">
+            <h1 class="justify-self-center md:px-8 lg:text-3xl sm:text-2xl font-semibold text-white ">DASHBOARD</h1>
+
+            <div class="justify-self-end flex items-center gap-1">
             <div class="size-12 sm:size-10 rounded-full lg:size-14 bg-white"aria-hidden="true"></div>
             <h2 class="text-white lg:text-2xl sm:text-2xl p-2">USUÁRIO</h2>
         </div>
+        </div>
+        
+
+
+        
     </header>
     <div class="flex min-h-screen flex-col md:flex-row">
         <aside class="items-start justify-center lg:text-3xl md:text-2xl text-xl w-full md:w-50 lg:w-64 md:min-h-screen md:shrink-0 bg-linear-to-b from-blue-300 to-indigo-800 text-white px-4 py-4 md:px-5 md:py-8">
@@ -43,8 +51,28 @@
                 </ul>
             </nav>
         </aside>
-    <main class="flex-1 min-w-0 bg-mist-900 p-4 md:p-8">
-
+    <main class="grid grid-cols-2 w-full flex-1 min-w-0 bg-mist-900 p-4 md:p-8 gap-8">
+        <section class="col-span-full flex flex-col items-center justify-center text-center text-xl md:text-2xl lg:text-3xl bg-blue-200 rounded-2xl hover:scale-103 transition-1000">
+            <h2>SALDO DISPONÍVEL:</h2>
+            <h3>R$00,00</h3>
+        </section>
+        <section class="flex flex-col justify-center items-center text-center text-xl md:text-2xl lg:text-3xl bg-blue-200 rounded-2xl hover:scale-103 transition-1000">
+            <h2>RECEITAS:</h2>
+            <h3>R$00,00</h3>
+        </section>
+        <section class="flex flex-col justify-center items-center text-center text-xl md:text-2xl lg:text-3xl bg-blue-200 rounded-2xl hover:scale-103 transition-1000">
+            <h2>GASTOS:</h2>
+            <h3>R$00,00</h3>
+        </section>
+        <section class="flex flex-col col-span-full text-xl md-text-2xl lg:text-3xl bg-blue-200 rounded-2xl p-5 gap-5 mb-50 hover:scale-103 transition-1000">
+            <h2>GASTOS POR CATEGORIA:</h2>
+            <div class="w-68 h-8 bg-gray-400"></div>
+            <p class="text-[0.5em] -mt-5">categoria-1</p>
+            <div class="w-50 h-8 bg-gray-400"></div>
+            <p class="text-[0.5em] -mt-5">categoria-2</p>
+            <div class="w-30 h-8 bg-gray-400"></div>
+            <p class="text-[0.5em] -mt-5">categoria-3</p>
+        </section>
     </main>
 </div>
 </body>
